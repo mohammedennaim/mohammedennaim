@@ -2,31 +2,26 @@
   <img src="./assets/header.svg" width="100%" alt="Mohammed Ennaim" />
 </div>
 
-<table>
-  <tr>
-    <td width="196" align="center" valign="middle">
-      <img src="https://mohammed-ennaim.vercel.app/profile.webp" width="168" height="168" alt="Portrait of Mohammed Ennaim" />
-    </td>
-    <td valign="middle">
-      <strong>Qarib is live on the App Store and the Play Store.</strong><br />
-      Flutter · Firebase · Spring Boot · Angular · React
-      <br /><br />
-      <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Open portfolio" /></a>
-      <a href="https://mohammed-ennaim.vercel.app/cv-mohammed-ennaim.pdf"><img src="https://img.shields.io/badge/Download%20CV-0B0D10?style=for-the-badge&logo=readthedocs&logoColor=D5BE91" alt="Download CV" /></a>
-      <br /><br />
-      <a href="https://www.linkedin.com/in/mohammed-ennaim/">LinkedIn</a>
-      ·
-      <a href="mailto:mohammedennaim@outlook.com">Email</a>
-      <br />
-      <a href="#about">About</a> ·
-      <a href="#experience">Experience</a> ·
-      <a href="#stack">Stack</a> ·
-      <a href="#projects">Projects</a> ·
-      <a href="#education">Education</a> ·
-      <a href="#contact">Contact</a>
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://mohammed-ennaim.vercel.app/profile.webp" width="168" height="168" align="left" hspace="16" alt="Portrait of Mohammed Ennaim" />
+  <strong>Qarib is live on the App Store and the Play Store.</strong><br />
+  Flutter · Firebase · Spring Boot · Angular · React
+  <br /><br />
+  <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Open portfolio" /></a>
+  <a href="https://mohammed-ennaim.vercel.app/cv-mohammed-ennaim.pdf"><img src="https://img.shields.io/badge/Download%20CV-0B0D10?style=for-the-badge&logo=readthedocs&logoColor=D5BE91" alt="Download CV" /></a>
+  <br /><br />
+  <a href="https://www.linkedin.com/in/mohammed-ennaim/">LinkedIn</a>
+  ·
+  <a href="mailto:mohammedennaim@outlook.com">Email</a>
+  <br />
+  <a href="#about">About</a> ·
+  <a href="#experience">Experience</a> ·
+  <a href="#stack">Stack</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#education">Education</a> ·
+  <a href="#contact">Contact</a>
+</p>
+<br clear="left" />
 
 ---
 
