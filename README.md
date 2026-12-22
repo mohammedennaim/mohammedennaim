@@ -1,34 +1,32 @@
 <div align="center">
-
   <img src="./assets/header.svg" width="100%" alt="Mohammed Ennaim" />
-
-  <img src="https://mohammed-ennaim.vercel.app/profile.webp" width="112" height="112" alt="Portrait of Mohammed Ennaim" />
-
-  <p>
-    <strong>Qarib is live on the App Store and the Play Store.</strong><br />
-    Flutter · Firebase · Spring Boot · Angular · React
-  </p>
-
-  <p>
-    <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Open portfolio" /></a>
-    <a href="https://mohammed-ennaim.vercel.app/cv-mohammed-ennaim.pdf"><img src="https://img.shields.io/badge/Download%20CV-0B0D10?style=for-the-badge&logo=readthedocs&logoColor=D5BE91" alt="Download CV" /></a>
-  </p>
-  <p>
-    <a href="https://www.linkedin.com/in/mohammed-ennaim/">LinkedIn</a>
-    ·
-    <a href="mailto:mohammedennaim@outlook.com">Email</a>
-  </p>
-
-  <p>
-    <a href="#about">About</a> ·
-    <a href="#experience">Experience</a> ·
-    <a href="#stack">Stack</a><br />
-    <a href="#projects">Projects</a> ·
-    <a href="#education">Education</a> ·
-    <a href="#contact">Contact</a>
-  </p>
-
 </div>
+
+<table>
+  <tr>
+    <td width="196" align="center" valign="middle">
+      <img src="https://mohammed-ennaim.vercel.app/profile.webp" width="168" height="168" alt="Portrait of Mohammed Ennaim" />
+    </td>
+    <td valign="middle">
+      <strong>Qarib is live on the App Store and the Play Store.</strong><br />
+      Flutter · Firebase · Spring Boot · Angular · React
+      <br /><br />
+      <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Open portfolio" /></a>
+      <a href="https://mohammed-ennaim.vercel.app/cv-mohammed-ennaim.pdf"><img src="https://img.shields.io/badge/Download%20CV-0B0D10?style=for-the-badge&logo=readthedocs&logoColor=D5BE91" alt="Download CV" /></a>
+      <br /><br />
+      <a href="https://www.linkedin.com/in/mohammed-ennaim/">LinkedIn</a>
+      ·
+      <a href="mailto:mohammedennaim@outlook.com">Email</a>
+      <br />
+      <a href="#about">About</a> ·
+      <a href="#experience">Experience</a> ·
+      <a href="#stack">Stack</a> ·
+      <a href="#projects">Projects</a> ·
+      <a href="#education">Education</a> ·
+      <a href="#contact">Contact</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
