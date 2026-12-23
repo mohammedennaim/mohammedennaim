@@ -89,8 +89,8 @@ Furniture e-commerce for Morocco, with catalog, checkout, delivery tracking, AR 
     <img src="https://mohammed-ennaim.vercel.app/projects/arova/assistant.webp" width="168" alt="AROVA AI assistant screen" />
   </a>
   <p>
-    <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/See%20AROVA-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="See AROVA on the portfolio" /></a>
-    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7461878288928661505/"><img src="./assets/badge-linkedin-lg.svg" height="28" alt="Read the AROVA post on LinkedIn" /></a>
+    <a href="https://mohammed-ennaim.vercel.app/"><img src="./assets/sections/btn-arova-en.svg" height="48" alt="See AROVA on the portfolio" /></a>
+    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7461878288928661505/"><img src="./assets/sections/btn-linkedin-post-en.svg" height="48" alt="Read the AROVA post on LinkedIn" /></a>
   </p>
 </div>
 
@@ -108,18 +108,19 @@ Car diagnostic app for drivers and used-car buyers. It connects to an OBD2 adapt
     <img src="./assets/autofix/dashboard.jpg" width="168" alt="AutoFix dashboard with vehicle health score and live data" />
   </a>
   <p>
-    <a href="https://autofix-gray.vercel.app/"><img src="https://img.shields.io/badge/Try%20the%20web%20demo-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Try the AutoFix web demo" /></a>
+    <a href="https://autofix-gray.vercel.app/"><img src="./assets/sections/btn-demo-en.svg" height="48" alt="Try the AutoFix web demo" /></a>
   </p>
 </div>
 
 <div align="center">
+
 ### AssureFlow
 Insurance platform on 8 microservices: SAGA, Kafka, Redis, JWT and RBAC. Spring Boot 3, Spring Cloud, PostgreSQL, Docker.
 
 The backend repository is private.
 
 <p>
-  <a href="https://github.com/mohammedennaim/AssureFlow-FrontEnd"><img src="https://img.shields.io/badge/View%20frontend-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="View the AssureFlow frontend" /></a>
+  <a href="https://github.com/mohammedennaim/AssureFlow-FrontEnd"><img src="./assets/sections/btn-frontend-en.svg" height="48" alt="View the AssureFlow frontend" /></a>
 </p>
 
 ### Other public work
@@ -129,8 +130,8 @@ JWT-secured logistics REST API, documented and containerized.
 Spring Boot 3 · PostgreSQL · Docker
 
 <p>
-  <a href="https://github.com/mohammedennaim/LogisticsFlow-api"><img src="https://img.shields.io/badge/View%20API%20code-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="View API code" /></a>
-  <a href="https://github.com/mohammedennaim/LogisticsFlow-UI"><img src="https://img.shields.io/badge/View%20UI%20code-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="View UI code" /></a>
+  <a href="https://github.com/mohammedennaim/LogisticsFlow-api"><img src="./assets/sections/btn-api-en.svg" height="48" alt="View API code" /></a>
+  <a href="https://github.com/mohammedennaim/LogisticsFlow-UI"><img src="./assets/sections/btn-ui-en.svg" height="48" alt="View UI code" /></a>
 </p>
 
 **Clinique Digitale**  
@@ -138,14 +139,15 @@ Patients, doctors and appointments.
 Java EE · JPA · Maven
 
 <p>
-  <a href="https://github.com/mohammedennaim/Platforme_de_Clinique_JEE"><img src="https://img.shields.io/badge/View%20project%20code-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="View project code" /></a>
+  <a href="https://github.com/mohammedennaim/Platforme_de_Clinique_JEE"><img src="./assets/sections/btn-code-en.svg" height="48" alt="View project code" /></a>
 </p>
 
 More project screens are on the portfolio.
 
 <p>
-  <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Open%20portfolio-D5BE91?style=flat-square&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Open the portfolio" /></a>
+  <a href="https://mohammed-ennaim.vercel.app/"><img src="./assets/sections/btn-portfolio-en.svg" height="48" alt="Open the portfolio" /></a>
 </p>
+
 </div>
 
 ---

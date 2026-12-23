@@ -89,8 +89,8 @@ E-commerce de meubles pour le Maroc : catalogue, paiement, suivi de livraison, r
     <img src="https://mohammed-ennaim.vercel.app/projects/arova/assistant.webp" width="168" alt="Assistant IA d’AROVA" />
   </a>
   <p>
-    <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Voir%20AROVA-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Voir AROVA sur le portfolio" /></a>
-    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7461878288928661505/"><img src="./assets/badge-linkedin-lg.svg" height="28" alt="Lire le post AROVA sur LinkedIn" /></a>
+    <a href="https://mohammed-ennaim.vercel.app/"><img src="./assets/sections/btn-arova-fr.svg" height="48" alt="Voir AROVA sur le portfolio" /></a>
+    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7461878288928661505/"><img src="./assets/sections/btn-linkedin-post-fr.svg" height="48" alt="Lire le post AROVA sur LinkedIn" /></a>
   </p>
 </div>
 
@@ -108,18 +108,19 @@ Application de diagnostic automobile pour les conducteurs et les acheteurs d’o
     <img src="./assets/autofix/dashboard.jpg" width="168" alt="Tableau de bord AutoFix avec score de santé et données en temps réel" />
   </a>
   <p>
-    <a href="https://autofix-gray.vercel.app/"><img src="https://img.shields.io/badge/Essayer%20la%20d%C3%A9mo%20web-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Essayer la démo web d’AutoFix" /></a>
+    <a href="https://autofix-gray.vercel.app/"><img src="./assets/sections/btn-demo-fr.svg" height="48" alt="Essayer la démo web d’AutoFix" /></a>
   </p>
 </div>
 
 <div align="center">
+
 ### AssureFlow
 Plateforme d’assurance sur 8 microservices : SAGA, Kafka, Redis, JWT et RBAC. Spring Boot 3, Spring Cloud, PostgreSQL, Docker.
 
 Le dépôt backend est privé.
 
 <p>
-  <a href="https://github.com/mohammedennaim/AssureFlow-FrontEnd"><img src="https://img.shields.io/badge/Voir%20le%20frontend-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="Voir le frontend d’AssureFlow" /></a>
+  <a href="https://github.com/mohammedennaim/AssureFlow-FrontEnd"><img src="./assets/sections/btn-frontend-fr.svg" height="48" alt="Voir le frontend d’AssureFlow" /></a>
 </p>
 
 ### Autres projets publics
@@ -129,8 +130,8 @@ API REST logistique sécurisée par JWT, documentée et conteneurisée.
 Spring Boot 3 · PostgreSQL · Docker
 
 <p>
-  <a href="https://github.com/mohammedennaim/LogisticsFlow-api"><img src="https://img.shields.io/badge/Code%20de%20l%E2%80%99API-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="Voir le code de l’API" /></a>
-  <a href="https://github.com/mohammedennaim/LogisticsFlow-UI"><img src="https://img.shields.io/badge/Code%20de%20l%E2%80%99interface-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="Voir le code de l’interface" /></a>
+  <a href="https://github.com/mohammedennaim/LogisticsFlow-api"><img src="./assets/sections/btn-api-fr.svg" height="48" alt="Voir le code de l’API" /></a>
+  <a href="https://github.com/mohammedennaim/LogisticsFlow-UI"><img src="./assets/sections/btn-ui-fr.svg" height="48" alt="Voir le code de l’interface" /></a>
 </p>
 
 **Clinique Digitale**  
@@ -138,14 +139,15 @@ Patients, médecins et rendez-vous.
 Java EE · JPA · Maven
 
 <p>
-  <a href="https://github.com/mohammedennaim/Platforme_de_Clinique_JEE"><img src="https://img.shields.io/badge/Voir%20le%20code-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="Voir le code du projet" /></a>
+  <a href="https://github.com/mohammedennaim/Platforme_de_Clinique_JEE"><img src="./assets/sections/btn-code-fr.svg" height="48" alt="Voir le code du projet" /></a>
 </p>
 
 D’autres écrans de projets sont sur le portfolio.
 
 <p>
-  <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Ouvrir%20le%20portfolio-D5BE91?style=flat-square&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Ouvrir le portfolio" /></a>
+  <a href="https://mohammed-ennaim.vercel.app/"><img src="./assets/sections/btn-portfolio-fr.svg" height="48" alt="Ouvrir le portfolio" /></a>
 </p>
+
 </div>
 
 ---
