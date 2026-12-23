@@ -1,9 +1,14 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Mohammed Ennaim" />
   <p>
     <a href="./README.fr.md"><img src="./assets/lang-en.svg" height="44" alt="English selected. Lire en français" /></a>
   </p>
-  <img src="https://mohammed-ennaim.vercel.app/profile.webp" width="132" height="132" alt="Portrait of Mohammed Ennaim" />  <h2>Mohammed Ennaim</h2>
+  <a href="https://mohammed-ennaim.vercel.app/"><img src="https://mohammed-ennaim.vercel.app/profile.webp" width="132" height="132" alt="Portrait of Mohammed Ennaim" /></a>
+
+
+# [$\color{#D5BE91}{\textsf{Mohammed Ennaim}}$](https://mohammed-ennaim.vercel.app/)
+
+  <h3>Full Stack Java/Angular · Mobile Flutter</h3>
+  <p>Currently at WAL-IT Services · Casablanca</p>
   <p><strong>Qarib is live on the App Store and the Play Store.</strong></p>
   <p>Flutter · Firebase · Spring Boot · Angular · React</p>  <p>
     <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Open portfolio" /></a>
