@@ -28,9 +28,6 @@
 ## About
 
 Full Stack Java/Angular and Mobile Flutter developer in **Casablanca**. I build apps that ship, and web platforms that stay maintainable after launch.
-
-Official Instagram: [@mohammed_ennaim](https://www.instagram.com/mohammed_ennaim/). The account ennaim.dev is not mine.
-
 **Qarib** connects clients with nearby providers and is live on both stores. At **WAL-IT Services**, I work on **Hub Paiements**, a banking platform used by partner banks.
 
 **80+** projects · **2** internships · **2** app stores · **8** AssureFlow microservices
