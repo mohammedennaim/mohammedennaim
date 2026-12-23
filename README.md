@@ -165,8 +165,8 @@ English · A2
 
 <div align="center">
 
-  <img width="420" src="https://github-readme-stats.vercel.app/api?username=mohammedennaim&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=D5BE91&text_color=F2EFE8&icon_color=D5BE91&ring_color=D5BE91" alt="GitHub stats for mohammedennaim" />
-  <img width="400" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedennaim&layout=compact&hide_border=true&bg_color=0B0D10&title_color=D5BE91&text_color=F2EFE8&langs_count=8&hide=css,html,scss,blade" alt="Most used languages on GitHub" />
+  <img width="420" height="175" src="https://github-readme-stats.vercel.app/api?username=mohammedennaim&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=D5BE91&text_color=F2EFE8&icon_color=D5BE91&ring_color=D5BE91" alt="GitHub stats for mohammedennaim" />
+  <img width="420" height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedennaim&layout=compact&card_width=467&hide_border=true&bg_color=0B0D10&title_color=D5BE91&text_color=F2EFE8&langs_count=8&hide=css,html,scss,blade" alt="Most used languages on GitHub" />
 
 </div>
 
