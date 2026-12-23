@@ -4,9 +4,7 @@
   </p>
   <a href="https://mohammed-ennaim.vercel.app/"><img src="https://mohammed-ennaim.vercel.app/profile.webp" width="132" height="132" alt="Portrait de Mohammed Ennaim" /></a>
 
-
-# [$\color{#D5BE91}{\textsf{Mohammed Ennaim}}$](https://mohammed-ennaim.vercel.app/)
-
+  <p><a href="https://mohammed-ennaim.vercel.app/"><img src="./assets/name.svg" height="56" alt="Mohammed Ennaim" /></a></p>
   <h3>Full Stack Java/Angular · Mobile Flutter</h3>
   <p>Actuellement chez WAL-IT Services · Casablanca</p>
   <p><strong>Qarib est en ligne sur l’App Store et le Play Store.</strong></p>
