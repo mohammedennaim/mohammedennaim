@@ -108,6 +108,26 @@ Furniture e-commerce for Morocco, with catalog, checkout, delivery tracking, AR 
   </p>
 </div>
 
+### AutoFix
+Car diagnostic app for drivers and used-car buyers. It connects to an OBD2 adapter over Bluetooth, reads DTC codes and live data, scores vehicle health, and explains each fault with its likely cost. It also covers symptom diagnosis, an AI assistant, pre-purchase checks, VIN and price tools, garages and SOS. Flutter on mobile and web, in French and Arabic.
+
+<div align="center">
+  <a href="https://autofix-gray.vercel.app/">
+    <img src="./assets/autofix/splash.jpg" width="168" alt="AutoFix splash screen preparing the OBD diagnostic" />
+  </a>
+  <a href="https://autofix-gray.vercel.app/">
+    <img src="./assets/autofix/connect.jpg" width="168" alt="AutoFix screen to pair a Bluetooth OBD adapter" />
+  </a>
+  <a href="https://autofix-gray.vercel.app/">
+    <img src="./assets/autofix/dashboard.jpg" width="168" alt="AutoFix dashboard with vehicle health score and live data" />
+  </a>
+  <p>
+    <a href="https://autofix-gray.vercel.app/"><img src="https://img.shields.io/badge/Try%20the%20web%20demo-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Try the AutoFix web demo" /></a>
+  </p>
+</div>
+
+The MVP runs on demo data. The repositories are private.
+
 ### AssureFlow
 Insurance platform on 8 microservices: SAGA, Kafka, Redis, JWT and RBAC. Spring Boot 3, Spring Cloud, PostgreSQL, Docker.
 
