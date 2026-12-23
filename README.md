@@ -6,28 +6,30 @@
   <img src="https://mohammed-ennaim.vercel.app/profile.webp" width="168" height="168" align="left" hspace="16" alt="Portrait of Mohammed Ennaim" />
   <strong>Qarib is live on the App Store and the Play Store.</strong><br />
   Flutter · Firebase · Spring Boot · Angular · React
-  <br /><br />
+  <br /><br /><br /><br />
   <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Open portfolio" /></a>
   <a href="https://mohammed-ennaim.vercel.app/cv-mohammed-ennaim.pdf"><img src="https://img.shields.io/badge/Download%20CV-0B0D10?style=for-the-badge&logo=readthedocs&logoColor=D5BE91" alt="Download CV" /></a>
-  <br /><br />
-  <a href="https://www.linkedin.com/in/mohammed-ennaim/">LinkedIn</a>
-  ·
-  <a href="mailto:mohammedennaim@outlook.com">Email</a>
-  <br />
-  <a href="#about">About</a> ·
-  <a href="#experience">Experience</a> ·
-  <a href="#stack">Stack</a> ·
-  <a href="#projects">Projects</a> ·
-  <a href="#education">Education</a> ·
-  <a href="#contact">Contact</a>
+  <br clear="left" />
 </p>
-<br clear="left" />
 
----
+<p align="right">
+  <a href="https://www.linkedin.com/in/mohammed-ennaim/"><img src="./assets/badge-linkedin.svg" height="20" align="left" hspace="2" alt="LinkedIn profile" /></a>
+  <a href="https://github.com/mohammedennaim"><img src="https://img.shields.io/badge/GitHub-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" align="left" hspace="2" alt="GitHub profile" /></a>
+  <a href="mailto:mohammedennaim@outlook.com"><img src="./assets/badge-email.svg" height="20" align="left" hspace="2" alt="Send an email" /></a>
+  <a href="#about"><img src="https://img.shields.io/badge/About-0B0D10?style=flat-square" alt="Go to About" /></a>
+  <a href="#experience"><img src="https://img.shields.io/badge/Experience-0B0D10?style=flat-square" alt="Go to Experience" /></a>
+  <a href="#stack"><img src="https://img.shields.io/badge/Stack-0B0D10?style=flat-square" alt="Go to Stack" /></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/Projects-0B0D10?style=flat-square" alt="Go to Projects" /></a>
+  <a href="#education"><img src="https://img.shields.io/badge/Education-0B0D10?style=flat-square" alt="Go to Education" /></a>
+  <a href="#contact"><img src="https://img.shields.io/badge/Contact-0B0D10?style=flat-square" alt="Go to Contact" /></a>
+  <br clear="all" />
+</p>
 
 ## About
 
 Full Stack Java/Angular and Mobile Flutter developer in **Casablanca**. I build apps that ship, and web platforms that stay maintainable after launch.
+
+Official Instagram: [@mohammed_ennaim](https://www.instagram.com/mohammed_ennaim/). The account ennaim.dev is not mine.
 
 **Qarib** connects clients with nearby providers and is live on both stores. At **WAL-IT Services**, I work on **Hub Paiements**, a banking platform used by partner banks.
 
@@ -89,8 +91,8 @@ Services app: nearby providers, requests and live tracking. Flutter, Firebase, G
     <img src="https://mohammed-ennaim.vercel.app/projects/qarib-order.webp" width="168" alt="Qarib service request screen" />
   </a>
   <p>
-    <a href="https://play.google.com/store/apps/details?id=com.qarib.qarib"><img src="https://img.shields.io/badge/Play%20Store-0B0D10?style=for-the-badge&logo=googleplay&logoColor=FFFFFF" alt="Qarib on the Play Store" /></a>
-    <a href="https://apps.apple.com/fr/app/qarib/id6756576905"><img src="https://img.shields.io/badge/App%20Store-0B0D10?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="Qarib on the App Store" /></a>
+    <a href="https://play.google.com/store/apps/details?id=com.qarib.qarib"><img src="https://img.shields.io/badge/Play%20Store-0B0D10?style=for-the-badge&logo=googleplay&logoColor=FFFFFF" alt="Open Qarib on the Play Store" /></a>
+    <a href="https://apps.apple.com/fr/app/qarib/id6756576905"><img src="https://img.shields.io/badge/App%20Store-0B0D10?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="Open Qarib on the App Store" /></a>
   </p>
 </div>
 
@@ -108,27 +110,44 @@ Furniture e-commerce for Morocco, with catalog, checkout, delivery tracking, AR 
     <img src="https://mohammed-ennaim.vercel.app/projects/arova/assistant.webp" width="168" alt="AROVA AI assistant screen" />
   </a>
   <p>
-    <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="See AROVA on the portfolio" /></a>
-    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7461878288928661505/"><img src="https://img.shields.io/badge/LinkedIn-0B0D10?style=for-the-badge&logo=linkedin&logoColor=D5BE91" alt="AROVA on LinkedIn" /></a>
+    <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/See%20AROVA-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="See AROVA on the portfolio" /></a>
+    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7461878288928661505/"><img src="./assets/badge-linkedin-lg.svg" height="28" alt="Read the AROVA post on LinkedIn" /></a>
   </p>
 </div>
 
 ### AssureFlow
 Insurance platform on 8 microservices: SAGA, Kafka, Redis, JWT and RBAC. Spring Boot 3, Spring Cloud, PostgreSQL, Docker.
 
-Frontend: [AssureFlow-FrontEnd](https://github.com/mohammedennaim/AssureFlow-FrontEnd). The backend repository is private.
+The backend repository is private.
+
+<p>
+  <a href="https://github.com/mohammedennaim/AssureFlow-FrontEnd"><img src="https://img.shields.io/badge/View%20frontend-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="View the AssureFlow frontend" /></a>
+</p>
 
 ### Other public work
 
 **Digital Logistics API**  
 JWT-secured logistics REST API, documented and containerized.  
-Spring Boot 3 · PostgreSQL · Docker · [API](https://github.com/mohammedennaim/LogisticsFlow-api) · [UI](https://github.com/mohammedennaim/LogisticsFlow-UI)
+Spring Boot 3 · PostgreSQL · Docker
+
+<p>
+  <a href="https://github.com/mohammedennaim/LogisticsFlow-api"><img src="https://img.shields.io/badge/View%20API%20code-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="View API code" /></a>
+  <a href="https://github.com/mohammedennaim/LogisticsFlow-UI"><img src="https://img.shields.io/badge/View%20UI%20code-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="View UI code" /></a>
+</p>
 
 **Clinique Digitale**  
 Patients, doctors and appointments.  
-Java EE · JPA · Maven · [GitHub](https://github.com/mohammedennaim/Platforme_de_Clinique_JEE)
+Java EE · JPA · Maven
 
-More screens are on the [portfolio](https://mohammed-ennaim.vercel.app/).
+<p>
+  <a href="https://github.com/mohammedennaim/Platforme_de_Clinique_JEE"><img src="https://img.shields.io/badge/View%20project%20code-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="View project code" /></a>
+</p>
+
+More project screens are on the portfolio.
+
+<p>
+  <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Open%20portfolio-D5BE91?style=flat-square&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Open the portfolio" /></a>
+</p>
 
 ---
 
@@ -172,7 +191,7 @@ Currently at WAL-IT Services. Open to a conversation about a new role, in Morocc
   <img src="https://img.shields.io/badge/Visit%20portfolio-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Visit portfolio" />
 </a>
 <a href="mailto:mohammedennaim@outlook.com">
-  <img src="https://img.shields.io/badge/Write%20an%20email-0B0D10?style=for-the-badge&logo=microsoftoutlook&logoColor=D5BE91" alt="Write an email" />
+  <img src="./assets/badge-email-lg.svg" height="28" alt="Write an email" />
 </a>
 <a href="https://wa.me/212771236530">
   <img src="https://img.shields.io/badge/WhatsApp-0B0D10?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" />
@@ -180,7 +199,17 @@ Currently at WAL-IT Services. Open to a conversation about a new role, in Morocc
 
 <br /><br />
 
-[mohammedennaim@outlook.com](mailto:mohammedennaim@outlook.com) · [+212 7 71 23 65 30](tel:+212771236530) · [LinkedIn](https://www.linkedin.com/in/mohammed-ennaim/) · [CV PDF](https://mohammed-ennaim.vercel.app/cv-mohammed-ennaim.pdf)
+<p>
+  <a href="mailto:mohammedennaim@outlook.com"><img src="./assets/badge-email.svg" height="20" alt="Email Mohammed Ennaim" /></a>
+  <a href="https://www.linkedin.com/in/mohammed-ennaim/"><img src="./assets/badge-linkedin.svg" height="20" alt="LinkedIn profile" /></a>
+  <a href="https://github.com/mohammedennaim"><img src="https://img.shields.io/badge/GitHub-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="GitHub profile" /></a>
+  <a href="https://www.instagram.com/mohammed_ennaim/"><img src="https://img.shields.io/badge/Instagram-0B0D10?style=flat-square&logo=instagram&logoColor=D5BE91" alt="Instagram profile" /></a>
+  <a href="https://mohammed-ennaim.vercel.app/cv-mohammed-ennaim.pdf"><img src="https://img.shields.io/badge/Download%20CV-0B0D10?style=flat-square&logo=readthedocs&logoColor=D5BE91" alt="Download CV" /></a>
+</p>
+
+<br /><br />
+
+mohammedennaim@outlook.com · +212 7 71 23 65 30
 
   <img src="./assets/footer.svg" width="100%" alt="" />
 
