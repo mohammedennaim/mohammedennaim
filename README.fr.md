@@ -14,45 +14,29 @@
     <a href="https://github.com/mohammedennaim"><img src="./assets/hero/social-github.svg" height="48" alt="Profil GitHub" /></a>
     <a href="mailto:mohammedennaim@outlook.com"><img src="./assets/hero/social-email.svg" height="48" alt="Envoyer un email" /></a>
   </p>
-  <p><img src="./assets/hero/nav-line-left.svg" height="28" alt="" /><a href="#à-propos"><img src="./assets/hero/nav-apropos.svg" height="28" alt="À propos" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#expérience"><img src="./assets/hero/nav-experience-fr.svg" height="28" alt="Expérience" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#stack"><img src="./assets/hero/nav-stack.svg" height="28" alt="Stack" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#projets"><img src="./assets/hero/nav-projets.svg" height="28" alt="Projets" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#formation"><img src="./assets/hero/nav-formation.svg" height="28" alt="Formation" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#contact"><img src="./assets/hero/nav-contact.svg" height="28" alt="Contact" /></a><img src="./assets/hero/nav-line-right.svg" height="28" alt="" /></p>
+  <p><img src="./assets/hero/nav-line-left.svg" height="28" alt="" /><a href="#a-propos"><img src="./assets/hero/nav-apropos.svg" height="28" alt="À propos" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#experience"><img src="./assets/hero/nav-experience-fr.svg" height="28" alt="Expérience" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#stack"><img src="./assets/hero/nav-stack.svg" height="28" alt="Stack" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#projets"><img src="./assets/hero/nav-projets.svg" height="28" alt="Projets" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#formation"><img src="./assets/hero/nav-formation.svg" height="28" alt="Formation" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#contact"><img src="./assets/hero/nav-contact.svg" height="28" alt="Contact" /></a><img src="./assets/hero/nav-line-right.svg" height="28" alt="" /></p>
 </div>
 
-## À propos
+<a name="a-propos"></a>
+<div align="center">
+  <img src="./assets/sections/title-apropos.svg" width="760" alt="À propos" />
+  <img src="./assets/sections/about-fr.svg" width="100%" alt="Des apps en production. Des plateformes maintenables. Développeur Full Stack Java/Angular et Mobile Flutter à Casablanca. Qarib met en relation les clients avec des prestataires proches et est en ligne sur les deux stores. Chez WAL-IT Services, je travaille sur Hub Paiements, une plateforme bancaire utilisée par des banques partenaires. 80+ projets · 2 stages · 2 stores · 8 microservices. Mobile: Apps Flutter en production · Banque: Hub Paiements · WAL-IT · Full stack: Angular · Spring Boot" />
+</div>
 
-Développeur Full Stack Java/Angular et Mobile Flutter à **Casablanca**. Je développe des applications qui vont jusqu’en production, et des plateformes web qui restent maintenables après le lancement.
-**Qarib** met en relation les clients avec des prestataires proches et est en ligne sur les deux stores. Chez **WAL-IT Services**, je travaille sur **Hub Paiements**, une plateforme bancaire utilisée par des banques partenaires.
+<br />
 
-**80+** projets · **2** stages · **2** stores · **8** microservices AssureFlow
+<a name="experience"></a>
+<div align="center">
+  <img src="./assets/sections/title-experience-fr.svg" width="760" alt="Expérience" />
+  <img src="./assets/sections/experience-fr.svg" width="100%" alt="Développeur Web Full Stack, WAL-IT Services · Casablanca, Avril 2026 – Aujourd’hui. Hub Paiements Instant Payment et Bulk Payments pour des banques partenaires. Refonte d’une application mobile Flutter pour un parcours de paiement plus clair. Participation à l’intégration NFC pour les paiements et les virements de compte à compte. Écrans Angular et microservices Spring Boot 3 (REST, PostgreSQL, JPA, MapStruct, Swagger). Livraison du back office, de la console d’administration et d’un simulateur de flux de paiement. OAuth2 avec Keycloak et CI/CD avec Docker, Jenkins et Nexus. Intégration d’API REST et GraphQL dans les applications mobiles. Flutter, Angular, Spring Boot, PostgreSQL, Keycloak, Docker, Jenkins, GraphQL | Développeur Full Stack, DevStraTech · Casablanca, Juin 2025 – Août 2025. ATS avec IA Suivi des candidatures avec React, API REST, JWT, Doctrine et Jira.  React, JWT, Doctrine, Jira | Développeur Full Stack, YaneCode · Safi, Mars 2023 – Avril 2023. App temps réel Firebase Firestore, sécurité par rôles et tableaux de bord PDF/Excel.  Firebase, PDF / Excel" />
+</div>
 
----
+<br />
 
-## Expérience
-
-### Développeur Web Full Stack · WAL-IT Services
-**Casablanca · Avril 2026 – Aujourd’hui**
-
-Hub Paiements : Instant Payment et Bulk Payments pour des banques partenaires.
-
-- Refonte d’une application mobile Flutter pour un parcours de paiement plus clair
-- Participation à l’intégration NFC pour les paiements et les virements de compte à compte
-- Écrans Angular et microservices Spring Boot 3 (REST, PostgreSQL, JPA, MapStruct, Swagger)
-- Livraison du back office, de la console d’administration et d’un simulateur de flux de paiement
-- OAuth2 avec Keycloak et CI/CD avec Docker, Jenkins et Nexus
-- Intégration d’API REST et GraphQL dans les applications mobiles
-
-### Développeur Full Stack · Stage · DevStraTech
-**Casablanca · Juin 2025 – Août 2025**
-
-ATS (suivi des candidatures) avec IA : React, API REST, JWT, Doctrine et Jira.
-
-### Développeur Full Stack · Stage · YaneCode
-**Safi · Mars 2023 – Avril 2023**
-
-Application web temps réel avec Firebase Firestore, sécurité par rôles et tableaux de bord PDF/Excel.
-
----
-
-## Stack
+<a name="stack"></a>
+<div align="center">
+  <img src="./assets/sections/title-stack.svg" width="760" alt="Stack" />
+</div>
 
 **Mobile** · Flutter · Dart · Firebase · Google Maps
 
@@ -63,8 +47,12 @@ Application web temps réel avec Firebase Firestore, sécurité par rôles et ta
 **Données & déploiement** · PostgreSQL · MongoDB · Redis · Docker · GitHub Actions · Jenkins
 
 ---
+<br />
+<a name="projets"></a>
 
-## Projets
+<div align="center">
+  <img src="./assets/sections/title-projets.svg" width="760" alt="Projets" />
+  </div>
 
 ### Qarib
 Application de services : prestataires à proximité, demandes et suivi en temps réel. Flutter, Firebase, Google Maps.
@@ -80,8 +68,10 @@ Application de services : prestataires à proximité, demandes et suivi en temps
     <img src="https://mohammed-ennaim.vercel.app/projects/qarib-order.webp" width="168" alt="Écran de demande de service Qarib" />
   </a>
   <p>
-    <a href="https://play.google.com/store/apps/details?id=com.qarib.qarib"><img src="https://img.shields.io/badge/Play%20Store-0B0D10?style=for-the-badge&logo=googleplay&logoColor=FFFFFF" alt="Ouvrir Qarib sur le Play Store" /></a>
-    <a href="https://apps.apple.com/fr/app/qarib/id6756576905"><img src="https://img.shields.io/badge/App%20Store-0B0D10?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="Ouvrir Qarib sur l’App Store" /></a>
+   <p>
+    <a href="https://apps.apple.com/fr/app/qarib/id6756576905"><img src="./assets/sections/btn-appstore.svg" height="48" alt="Ouvrir Qarib sur l’App Store" /></a>
+    <a href="https://play.google.com/store/apps/details?id=com.qarib.qarib"><img src="./assets/sections/btn-googleplay.svg" height="48" alt="Ouvrir Qarib sur le Play Store" /></a>
+ 
   </p>
 </div>
 
@@ -122,8 +112,7 @@ Application de diagnostic automobile pour les conducteurs et les acheteurs d’o
   </p>
 </div>
 
-Le MVP fonctionne avec des données de démonstration. Les dépôts sont privés.
-
+<div align="center">
 ### AssureFlow
 Plateforme d’assurance sur 8 microservices : SAGA, Kafka, Redis, JWT et RBAC. Spring Boot 3, Spring Cloud, PostgreSQL, Docker.
 
@@ -157,29 +146,24 @@ D’autres écrans de projets sont sur le portfolio.
 <p>
   <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Ouvrir%20le%20portfolio-D5BE91?style=flat-square&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Ouvrir le portfolio" /></a>
 </p>
+</div>
 
 ---
+<br />
 
-## Formation
+<a name="formation"></a>
+<div align="center">
+  <img src="./assets/sections/title-formation.svg" width="760" alt="Formation" />
+  <img src="./assets/sections/education-fr.svg" width="100%" alt="Développeur Web Full Stack · Java / Angular / Spring, YouCode – UM6P, 2024 – Avr. 2026 · Développement Digital, ISTA NTIC, Safi, 2021 – 2023 · Baccalauréat Sciences de la Vie et de la Terre, Lycée Imam El Boukhary, Youssoufia, 2020 – 2021. Langues: Arabe · langue maternelle, Français · A2, Anglais · A2" />
+</div>
 
-**Développeur Web Full Stack · Java / Angular / Spring**  
-YouCode – UM6P · 2024 – Avr. 2026
-
-**Développement Digital**  
-ISTA NTIC, Safi · 2021 – 2023
-
-**Baccalauréat Sciences de la Vie et de la Terre**  
-Lycée Imam El Boukhary, Youssoufia · 2020 – 2021
-
-Arabe · langue maternelle  
-Français · A2  
-Anglais · A2
 
 ---
-
-## GitHub
+<br />
 
 <div align="center">
+  <img src="./assets/sections/title-github.svg" width="760" alt="GitHub" />
+  <br />
 
   <img width="420" height="175" src="https://github-readme-stats.vercel.app/api?username=mohammedennaim&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=D5BE91&text_color=F2EFE8&icon_color=D5BE91&ring_color=D5BE91&locale=fr" alt="Statistiques GitHub de mohammedennaim" />
   <img width="420" height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedennaim&layout=compact&card_width=467&hide_border=true&bg_color=0B0D10&title_color=D5BE91&text_color=F2EFE8&langs_count=8&hide=css,html,scss,blade&locale=fr" alt="Langages les plus utilisés sur GitHub" />
@@ -188,35 +172,23 @@ Anglais · A2
 
 ---
 
-## Contact
-
+<a name="contact"></a>
 <div align="center">
+  <img src="./assets/sections/title-contact.svg" width="760" alt="Contact" />
 
-Actuellement chez WAL-IT Services. Ouvert à un échange pour un nouveau poste, au Maroc ou à l’international.
+Actuellement chez **WAL-IT Services**. Ouvert à un échange pour un nouveau poste, au Maroc ou à l’international.
 
-<br />
-
-<a href="https://mohammed-ennaim.vercel.app/">
-  <img src="https://img.shields.io/badge/Voir%20le%20portfolio-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Voir le portfolio" />
-</a>
-<a href="mailto:mohammedennaim@outlook.com">
-  <img src="./assets/badge-email-lg.svg" height="28" alt="Écrire un email" />
-</a>
-<a href="https://wa.me/212771236530">
-  <img src="https://img.shields.io/badge/WhatsApp-0B0D10?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" />
-</a>
-
-<br /><br />
-
-<p>
-  <a href="mailto:mohammedennaim@outlook.com"><img src="./assets/badge-email.svg" height="20" alt="Envoyer un email à Mohammed Ennaim" /></a>
-  <a href="https://www.linkedin.com/in/mohammed-ennaim/"><img src="./assets/badge-linkedin.svg" height="20" alt="Profil LinkedIn" /></a>
-  <a href="https://github.com/mohammedennaim"><img src="https://img.shields.io/badge/GitHub-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="Profil GitHub" /></a>
-  <a href="https://www.instagram.com/mohammed_ennaim/"><img src="https://img.shields.io/badge/Instagram-0B0D10?style=flat-square&logo=instagram&logoColor=D5BE91" alt="Profil Instagram" /></a>
-  <a href="https://mohammed-ennaim.vercel.app/cv-mohammed-ennaim.pdf"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20le%20CV-0B0D10?style=flat-square&logo=readthedocs&logoColor=D5BE91" alt="Télécharger le CV" /></a>
-</p>
-
-<br /><br />
+  <p>
+    <a href="https://mohammed-ennaim.vercel.app/"><img src="./assets/hero/btn-portfolio.svg" height="58" alt="Ouvrir le portfolio" /></a>
+    <a href="https://mohammed-ennaim.vercel.app/cv-mohammed-ennaim.pdf"><img src="./assets/hero/btn-cv-fr.svg" height="58" alt="Télécharger le CV" /></a>
+  </p>
+  <p>
+    <a href="https://www.linkedin.com/in/mohammed-ennaim/"><img src="./assets/hero/social-linkedin.svg" height="48" alt="Profil LinkedIn" /></a>
+    <a href="https://github.com/mohammedennaim"><img src="./assets/hero/social-github.svg" height="48" alt="Profil GitHub" /></a>
+    <a href="mailto:mohammedennaim@outlook.com"><img src="./assets/hero/social-email.svg" height="48" alt="Envoyer un email" /></a>
+    <a href="https://wa.me/212771236530"><img src="./assets/sections/btn-whatsapp.svg" height="48" alt="WhatsApp" /></a>
+    <a href="https://www.instagram.com/mohammed_ennaim/"><img src="./assets/sections/btn-instagram.svg" height="48" alt="Profil Instagram" /></a>
+  </p>
 
 mohammedennaim@outlook.com · +212 7 71 23 65 30
 

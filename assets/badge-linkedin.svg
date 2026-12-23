@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="78" height="20" role="img" aria-label="LinkedIn">
-  <rect width="78" height="20" rx="2" fill="#0B0D10"/>
-  <rect x="5" y="4" width="12" height="12" rx="2" fill="#D5BE91"/>
-  <circle cx="8.2" cy="7.1" r="1.05" fill="#0B0D10"/>
-  <rect x="7.35" y="9.1" width="1.7" height="4.6" rx="0.4" fill="#0B0D10"/>
-  <path d="M10.7 9.1h1.55v.7c.35-.55.9-.86 1.62-.86 1.2 0 1.78.74 1.78 2.05v2.71h-1.7v-2.45c0-.62-.24-.96-.74-.96-.52 0-.81.36-.81.98v2.43h-1.7V9.1z" fill="#0B0D10"/>
-  <text x="23" y="14" fill="#F2EFE8" font-family="Verdana, Geneva, sans-serif" font-size="11">LinkedIn</text>
-</svg>
