@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="62" viewBox="0 0 760 62" role="img" aria-label="Mohammed Ennaim">
+  <title>Mohammed Ennaim</title>
+  <defs>
+    <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#BF9653" stop-opacity="0"/><stop offset="1" stop-color="#BF9653"/></linearGradient>
+    <linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#BF9653"/><stop offset="1" stop-color="#BF9653" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="20" y="31" width="120" height="2" fill="url(#l)"/>
+  <rect x="620" y="31" width="120" height="2" fill="url(#r)"/>
+  <text x="380" y="49" text-anchor="middle" textLength="440" lengthAdjust="spacingAndGlyphs" fill="#BF9653" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700">Mohammed Ennaim</text>
+</svg>

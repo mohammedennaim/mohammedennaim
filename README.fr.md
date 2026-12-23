@@ -1,30 +1,20 @@
 <div align="center">
-  <p>
-    <a href="./README.md"><img src="./assets/lang-fr.svg" height="44" alt="Français sélectionné. Read in English" /></a>
-  </p>
-  <a href="https://mohammed-ennaim.vercel.app/"><img src="https://mohammed-ennaim.vercel.app/profile.webp" width="132" height="132" alt="Portrait de Mohammed Ennaim" /></a>
-
-  <p><a href="https://mohammed-ennaim.vercel.app/"><img src="./assets/name.svg" height="56" alt="Mohammed Ennaim" /></a></p>
+  <p><a href="./README.md"><img src="./assets/lang-fr.svg" height="44" alt="Français sélectionné. Read in English" /></a></p>
+  <a href="https://mohammed-ennaim.vercel.app/"><img src="./assets/hero/avatar.svg" width="196" height="196" alt="Portrait de Mohammed Ennaim" /></a>
+  <p><a href="https://mohammed-ennaim.vercel.app/"><img src="./assets/hero/name.svg" height="62" alt="Mohammed Ennaim" /></a></p>
   <h3>Full Stack Java/Angular · Mobile Flutter</h3>
-  <p>Actuellement chez WAL-IT Services · Casablanca</p>
-  <p><strong>Qarib est en ligne sur l’App Store et le Play Store.</strong></p>
-  <p>Flutter · Firebase · Spring Boot · Angular · React</p>  <p>
-    <a href="https://mohammed-ennaim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-D5BE91?style=for-the-badge&logo=vercel&logoColor=0B0D10&labelColor=D5BE91" alt="Ouvrir le portfolio" /></a>
-    <a href="https://mohammed-ennaim.vercel.app/cv-mohammed-ennaim.pdf"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20le%20CV-0B0D10?style=for-the-badge&logo=readthedocs&logoColor=D5BE91" alt="Télécharger le CV" /></a>
-  </p>  <p>
-    <a href="https://www.linkedin.com/in/mohammed-ennaim/"><img src="./assets/badge-linkedin.svg" height="20" alt="Profil LinkedIn" /></a>
-    &nbsp;
-    <a href="https://github.com/mohammedennaim"><img src="https://img.shields.io/badge/GitHub-0B0D10?style=flat-square&logo=github&logoColor=D5BE91" alt="Profil GitHub" /></a>
-    &nbsp;
-    <a href="mailto:mohammedennaim@outlook.com"><img src="./assets/badge-email.svg" height="20" alt="Envoyer un email" /></a>
-  </p>  <p>
-    <a href="#à-propos">À propos</a> &nbsp;·&nbsp;
-    <a href="#expérience">Expérience</a> &nbsp;·&nbsp;
-    <a href="#stack">Stack</a> &nbsp;·&nbsp;
-    <a href="#projets">Projets</a> &nbsp;·&nbsp;
-    <a href="#formation">Formation</a> &nbsp;·&nbsp;
-    <a href="#contact">Contact</a>
+  <p><img src="./assets/hero/meta-fr.svg" height="24" alt="Casablanca, Maroc · WAL-IT Services" /></p>
+  <p><a href="https://mohammed-ennaim.vercel.app/"><img src="./assets/hero/qarib-card-fr.svg" height="92" alt="Qarib est en ligne sur l’App Store et le Play Store. Flutter · Firebase · Spring Boot · Angular · React" /></a><a href="https://apps.apple.com/fr/app/qarib/id6756576905"><img src="./assets/hero/qarib-appstore.svg" height="92" alt="Télécharger Qarib sur l’App Store" /></a><a href="https://play.google.com/store/apps/details?id=com.qarib.qarib"><img src="./assets/hero/qarib-googleplay.svg" height="92" alt="Télécharger Qarib sur Google Play" /></a></p>
+  <p>
+    <a href="https://mohammed-ennaim.vercel.app/"><img src="./assets/hero/btn-portfolio.svg" height="58" alt="Ouvrir le portfolio" /></a>
+    <a href="https://mohammed-ennaim.vercel.app/cv-mohammed-ennaim.pdf"><img src="./assets/hero/btn-cv-fr.svg" height="58" alt="Télécharger le CV" /></a>
   </p>
+  <p>
+    <a href="https://www.linkedin.com/in/mohammed-ennaim/"><img src="./assets/hero/social-linkedin.svg" height="48" alt="Profil LinkedIn" /></a>
+    <a href="https://github.com/mohammedennaim"><img src="./assets/hero/social-github.svg" height="48" alt="Profil GitHub" /></a>
+    <a href="mailto:mohammedennaim@outlook.com"><img src="./assets/hero/social-email.svg" height="48" alt="Envoyer un email" /></a>
+  </p>
+  <p><img src="./assets/hero/nav-line-left.svg" height="28" alt="" /><a href="#à-propos"><img src="./assets/hero/nav-apropos.svg" height="28" alt="À propos" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#expérience"><img src="./assets/hero/nav-experience-fr.svg" height="28" alt="Expérience" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#stack"><img src="./assets/hero/nav-stack.svg" height="28" alt="Stack" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#projets"><img src="./assets/hero/nav-projets.svg" height="28" alt="Projets" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#formation"><img src="./assets/hero/nav-formation.svg" height="28" alt="Formation" /></a><img src="./assets/hero/nav-dot.svg" height="28" alt="" /><a href="#contact"><img src="./assets/hero/nav-contact.svg" height="28" alt="Contact" /></a><img src="./assets/hero/nav-line-right.svg" height="28" alt="" /></p>
 </div>
 
 ## À propos
