@@ -1,5 +1,8 @@
 <div align="center">
   <img src="./assets/header.svg" width="100%" alt="Mohammed Ennaim" />
+  <p>
+    <a href="./README.fr.md"><img src="./assets/lang-en.svg" height="44" alt="English selected. Lire en français" /></a>
+  </p>
   <img src="https://mohammed-ennaim.vercel.app/profile.webp" width="132" height="132" alt="Portrait of Mohammed Ennaim" />  <h2>Mohammed Ennaim</h2>
   <p><strong>Qarib is live on the App Store and the Play Store.</strong></p>
   <p>Flutter · Firebase · Spring Boot · Angular · React</p>  <p>
